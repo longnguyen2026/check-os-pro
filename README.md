@@ -7,7 +7,7 @@ Bản 1.4 bổ sung xuất báo cáo tổng hợp XML và HTML một trang.
 Upload toàn bộ 5 tệp trong repository `longnguyen2026/hardware-diagnostic`, nhánh `main`, sau đó chạy:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/longnguyen2026/hardware-diagnostic/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/longnguyen2026/check-os-pro/main/install.sh | bash
 ```
 
 Chạy:
