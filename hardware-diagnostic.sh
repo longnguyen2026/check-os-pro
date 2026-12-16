@@ -521,7 +521,7 @@ menu() {
             6) crash_analysis ;;
             7) if have xdg-open; then xdg-open "$REPORT_ROOT" >/dev/null 2>&1 || true; else echo "$REPORT_ROOT"; fi ;;
             8)
-                latest_html="$(find "$REPORT_ROOT" -type f -name 'FULL-REPORT.html' -printf '%T@ %p\\n' 2>/dev/null | sort -nr | head -n 1 | cut -d' ' -f2-)"
+                latest_html="$(find "$REPORT_ROOT" -type f -name 'FULL-REPORT.html' -printf '%T@ %p\n' 2>/dev/null | sort -nr | head -n 1 | cut -d' ' -f2-)"
                 if [[ -n "$latest_html" && -s "$latest_html" ]]; then
                     if have xdg-open; then
                         xdg-open "$latest_html" >/dev/null 2>&1 &
