@@ -23,3 +23,4 @@ EOF
 chmod 755 "${BIN_DIR}/longpro-diagnostic"
 echo "Đã cài LONG PRO HARDWARE DIAGNOSTIC v1.4."
 echo "Chạy: ${BIN_DIR}/longpro-diagnostic"
+"$HOME/.local/bin/longpro-diagnostic"
