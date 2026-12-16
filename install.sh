@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
-REPO_RAW="https://raw.githubusercontent.com/longnguyen2026/hardware-diagnostic/main"
+REPO_RAW="https://raw.githubusercontent.com/longnguyen2026/check-os-pro/main"
 DEST="${HOME}/.local/share/long-pro-hardware-diagnostic"
 BIN_DIR="${HOME}/.local/bin"
 mkdir -p "$DEST" "$BIN_DIR"
