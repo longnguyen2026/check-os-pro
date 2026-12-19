@@ -16,6 +16,11 @@ Chạy:
 longpro-diagnostic
 ```
 
+# Chạy kiểm tra ổ cứng
+````bash
+bash <(curl -fsSL https://raw.githubusercontent.com/longnguyen2026/check-os-pro/main/check-disk.sh)
+````
+
 ## Tệp báo cáo
 
 Mỗi lần chọn kiểm tra toàn bộ, chương trình tạo:
